@@ -36,5 +36,13 @@ public class Aluno {
         else if (media < 5.0) {return "reprovado";}
         else {return "recuperação";}
     }
+    @Override
+    public String toString() {
+        return String.format("Aluno: %s | Notas: %.2f, %.2f, %.2f | Média: %.2f | Situação: %s",
+                this.nome, this.nota1, this.nota2, this.nota3,
+                calcularMedia(),
+                obterSituacao()
+        );
+    }
 }
 
